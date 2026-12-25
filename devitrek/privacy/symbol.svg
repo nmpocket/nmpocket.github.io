@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title">
+  <title id="title">DeviTrek</title>
+  <defs>
+    <path
+      id="arrow"
+      d="M12 346V198Q12 158 44 133L124 71Q156 46 198 46H365V15
+         Q365 0 377 10L468 95Q478 104 468 113L377 199
+         Q365 210 365 195V161H240Q205 161 181 179L48 282
+         Q16 307 12 346Z"
+    />
+  </defs>
+  <use href="#arrow" fill="#A4C8FF" />
+  <use href="#arrow" fill="#F4F6FA" transform="rotate(180 250 250)" />
+</svg>
